@@ -2692,7 +2692,7 @@ body::after {
           <div class="tl-item"><div class="tl-time">09:00</div><div><div class="tl-title">A Entrada na Sala Secreta</div><div class="tl-speaker">Carol Coutinho</div><div class="tl-desc">Ritual de abertura, regras da sala e entrega do material exclusivo</div></div></div>
           <div class="tl-item"><div class="tl-time">09:15</div><div><div class="tl-title">Os Novos Desafios do Direito de Família</div><div class="tl-speaker">Carol Coutinho</div><div class="tl-desc">Principais oportunidades, desafios e caminhos para novos honorários</div></div></div>
           <div class="tl-item"><div class="tl-time">10:15</div><div><div class="tl-title">Os Bastidores da Advocacia Familiarista</div><div class="tl-speaker">Renê Freitas</div><div class="tl-desc">Como ser o rosto do escritório mas ter uma operação bem escalada nos bastidores</div></div></div>
-          <div class="tl-item"><div class="tl-time">11:00</div><div><div class="tl-title">Networking Guiado no ExtraJudicial</div><div class="tl-speaker">Ana Carolina Tedoldi · Bárbara Falcão · Carol Coutinho</div><div class="tl-desc">Trocas qualificadas sobre mudanças decorrentes do novo código civil e da reforma tributária</div></div></div>
+          <div class="tl-item"><div class="tl-time">11:00</div><div><div class="tl-title">Networking Guiado no ExtraJudicial</div><div class="tl-speaker">Ana Carolina Tedoldi · Carol Coutinho</div><div class="tl-desc">Trocas qualificadas sobre mudanças decorrentes do novo código civil e da reforma tributária</div></div></div>
           <div class="tl-item tl-break"><div class="tl-time">12:30</div><div><div class="tl-title">Almoço de Networking</div></div></div>
           <div class="tl-item"><div class="tl-time">14:00</div><div><div class="tl-title">Como ter um Escritório Forte em Divórcio e Inventário</div><div class="tl-speaker">Sandro Gaspar</div><div class="tl-desc">Oficina prática: a combinação de duas expertises para obter altos honorários</div></div></div>
           <div class="tl-item"><div class="tl-time">15:10</div><div><div class="tl-title">Hackeando o Marketing na Era da IA</div><div class="tl-speaker">Nyna Gomes</div><div class="tl-desc">O segredo dos experts que conseguem visualizações virais e clientes constantes</div></div></div>
@@ -2762,17 +2762,6 @@ body::after {
         <div class="sp-role">Advogada</div>
         <div class="sp-area">Planejamento Patrimonial e Sucessório</div>
         <div class="sp-bio">Especializada em proteção, organização e sucessão do patrimônio familiar. Traduz holding familiar e estruturas patrimoniais de forma estratégica.</div>
-      </div>
-    </div>
-    <div class="sp-card">
-      <div class="sp-photo">
-        <img src="fotos palestrantes/Bárbara Falcão.png" alt="Bárbara Falcão">
-      </div>
-      <div class="sp-info">
-        <div class="sp-name">Bárbara Falcão</div>
-        <div class="sp-role">Advogada</div>
-        <div class="sp-area">Demandas extrajudiciais de família</div>
-        <div class="sp-bio">Forte atuação em advocacia extrajudicial. Mentora e fundadora da Comunidade Família Extrajudicial.</div>
       </div>
     </div>
     <div class="sp-card">
@@ -3088,8 +3077,8 @@ body::after {
         <span class="pc-amount">997</span>
       </div>
       <div class="pc-separator"></div>
-      <div class="pc-installment">ou <b>12× de R$99,70</b> no cartão</div>
-      <button class="btn-pricing" onclick="document.getElementById('investimento').scrollIntoView({behavior:'smooth'})">
+      <div class="pc-installment">ou <b>12× de R$99,68</b> no cartão</div>
+      <button class="btn-pricing" onclick="window.open('https://chk.eduzz.com/39ZRKZ6BWE','_blank')">
         <span>Garantir Minha Vaga</span>
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M8 3l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </button>
@@ -3263,6 +3252,23 @@ if (heroEl) {
     });
   });
 }
+</script>
+<script>
+(function() {
+     const utmParamQueryString = new URLSearchParams(window.location.search);
+     if (utmParamQueryString.toString()) {
+          var navLinks = document.querySelectorAll('a');
+          navLinks.forEach(function(item) {
+               if (item.href.indexOf('chk.eduzz.com') !== -1) {
+                    if (item.href.indexOf('?') === -1) {
+                         item.href += '?' + utmParamQueryString.toString();
+                    } else {
+                         item.href += '&' + utmParamQueryString.toString();
+                    }
+               }
+          });
+     }
+})();
 </script>
 </body>
 </html>
