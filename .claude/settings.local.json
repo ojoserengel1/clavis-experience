@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:cryptix.framer.website)",
+      "WebFetch(domain:pandawa.framer.ai)",
+      "WebFetch(domain:wprotemplate.framer.website)",
+      "WebFetch(domain:jet.framer.website)",
+      "Bash(git init:*)",
+      "Bash(git branch:*)"
+    ]
+  }
+}

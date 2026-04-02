@@ -679,8 +679,11 @@ body::after {
 }
 
 @media (max-width: 750px) {
-  .diff-layout { grid-template-columns: 1fr; gap: var(--space-10); }
-  .diff-divider { display: none; }
+  .diff-layout { grid-template-columns: 1fr; gap: 0; }
+  .diff-divider { display: none !important; }
+  .diff-col { padding: 0; }
+  .diff-col--yes { margin-top: var(--space-10); }
+  .diff-header { margin-bottom: var(--space-12); }
 }
 
 /* Divider central line */
