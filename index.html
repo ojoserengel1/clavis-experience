@@ -443,6 +443,7 @@ body::after {
   .hero-info-item:last-child { border-right: none; }
   .hero-info-val { font-size: 0.95rem; }
   .hero-info-label { font-size: 0.65rem; }
+  .hero-headline { font-size: 3.2rem; }
   .hero-line { display: none; }
   .hero-diamond { display: none; }
 }
@@ -679,9 +680,10 @@ body::after {
 }
 
 @media (max-width: 750px) {
+  .diff-section { padding-left: clamp(1.5rem, 5vw, 2.5rem); padding-right: clamp(1.5rem, 5vw, 2.5rem); }
   .diff-layout { grid-template-columns: 1fr; gap: 0; }
   .diff-divider { display: none !important; }
-  .diff-col { padding: 0; }
+  .diff-col { padding: 0 var(--space-4); }
   .diff-col--yes { margin-top: var(--space-10); }
   .diff-header { margin-bottom: var(--space-12); }
 }
